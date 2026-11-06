@@ -19,7 +19,7 @@ import (
 	"sync"
 
 	"gitee.com/ivfzhou/csms/comm/conn"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 const (

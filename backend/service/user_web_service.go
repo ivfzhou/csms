@@ -42,7 +42,7 @@ import (
 	"gitee.com/ivfzhou/csms/comm/model"
 	"gitee.com/ivfzhou/csms/comm/query"
 	"gitee.com/ivfzhou/csms/comm/util"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 // SessionInfo 用户登录信息。

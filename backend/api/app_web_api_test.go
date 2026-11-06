@@ -33,7 +33,7 @@ import (
 	"gitee.com/ivfzhou/csms/comm/model"
 	"gitee.com/ivfzhou/csms/comm/util"
 	mvt "gitee.com/ivfzhou/modify-variables-temporarily/v3"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 func TestAppWebRegister(t *testing.T) {

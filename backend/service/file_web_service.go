@@ -38,7 +38,7 @@ import (
 	"gitee.com/ivfzhou/csms/comm/errs"
 	"gitee.com/ivfzhou/csms/comm/log"
 	"gitee.com/ivfzhou/csms/comm/model"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 // 文件上传信息。
