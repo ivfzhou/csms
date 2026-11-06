@@ -23,7 +23,7 @@ import (
 	gorm "gorm.io/gorm/logger"
 
 	"gitee.com/ivfzhou/csms/comm/cfg"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 var (

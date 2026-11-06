@@ -14,7 +14,7 @@ go 1.26
 
 require (
 	gitee.com/ivfzhou/goroutine-util v1.0.8
-	gitee.com/ivfzhou/tus_client/v2 v2.1.3
+	gitee.com/ivfzhou/tus-client/v2 v2.1.4
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-playground/locales v0.14.1

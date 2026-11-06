@@ -24,7 +24,7 @@ import (
 	"gitee.com/ivfzhou/csms/comm/ctxs"
 	"gitee.com/ivfzhou/csms/comm/log"
 	"gitee.com/ivfzhou/csms/comm/util"
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 var (

@@ -16,7 +16,7 @@ import (
 	"context"
 	"strings"
 
-	tus "gitee.com/ivfzhou/tus_client/v2"
+	tus "gitee.com/ivfzhou/tus-client/v2"
 )
 
 // 日志等级。
