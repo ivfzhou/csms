@@ -37,7 +37,7 @@
     ```
 1. 生成 GORM 代码：
     ```shell
-    go run -C ./comm ./ -database ./database.sql
+    go run -C ./comm ./ -database ../database.sql
     ```
 1. 生成 Swagger API 文档（[swag 命令](https://github.com/swaggo/swag)）：
     ```shell
