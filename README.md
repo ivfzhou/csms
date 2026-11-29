@@ -134,7 +134,7 @@
     ```
 1. 然后运行 [ijhttp](https://www.jetbrains.com/ijhttp/download) 脚本：
     ```shell
-    ijhttp ./testdata/all_api_test.http
+    ijhttp ./all_api_test.http
     ```
 
 # 六、自动化签名工具使用
