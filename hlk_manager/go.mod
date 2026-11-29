@@ -13,8 +13,8 @@ module gitee.com/ivfzhou/csms/hlk_manager
 go 1.26
 
 require (
-	gitee.com/ivfzhou/csms/backend v1.0.1
-	gitee.com/ivfzhou/csms/comm v1.0.1
+	gitee.com/ivfzhou/csms/backend v1.0.2
+	gitee.com/ivfzhou/csms/comm v1.0.2
 	github.com/gin-gonic/gin v1.12.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 )
