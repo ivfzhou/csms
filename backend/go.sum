@@ -1,9 +1,9 @@
 filippo.io/edwards25519 v1.2.0 h1:crnVqOiS4jqYleHd9vaKZ+HKtHfllngJIiOpNpoJsjo=
 filippo.io/edwards25519 v1.2.0/go.mod h1:xzAOLCNug/yB62zG1bQ8uziwrIqIuxhctzJT18Q77mc=
-gitee.com/ivfzhou/csms/comm v1.0.1 h1:+bVbSbSfGmHeVpEk5I26qp+SVw6gk03noGhT9XCnEAA=
-gitee.com/ivfzhou/csms/comm v1.0.1/go.mod h1:tEVsxz6hzhLCI76t+5CMsXlg2LgBjJFzdc8n5Z++UWg=
-gitee.com/ivfzhou/csms/fastlane_proxy v1.0.0 h1:AvOxTFMwQWzZ3nt2L9+57EycLj7q8Gy/vj8eMOvLldY=
-gitee.com/ivfzhou/csms/fastlane_proxy v1.0.0/go.mod h1:YgWS7lIqpfgS/YLDuj4GpY1Mf1snJp/3S2iIJw1KvlE=
+gitee.com/ivfzhou/csms/comm v1.0.2 h1:pPi0tFwWx3bmF7RCzMwF6c0whw/T+UuhJNPmRnIOJ+4=
+gitee.com/ivfzhou/csms/comm v1.0.2/go.mod h1:1YnNHlxOQE1Mu5NYAuenLp1EERgu+Qa8ernPAqlJR3c=
+gitee.com/ivfzhou/csms/fastlane_proxy v1.0.2 h1:wg7VzdIrXoPtV6Bog5l5foP8aqNPs0g0whhGbCMIGBs=
+gitee.com/ivfzhou/csms/fastlane_proxy v1.0.2/go.mod h1:/8zlz9E3ehT4c+qXoaKZLeGzItKTe8XbyhFlKr2Q3Ks=
 gitee.com/ivfzhou/goroutine-util v1.0.8 h1:Gw8piygNRhcZDQOoTCUzHmXIi+wTCNuntB3TBmZo48Q=
 gitee.com/ivfzhou/goroutine-util v1.0.8/go.mod h1:Qa6PYWSZ84helnlRX2gHDZnhEPOCuCNGFhQ/p+yiJmY=
 gitee.com/ivfzhou/modify-variables-temporarily/v3 v3.0.2 h1:KS4z0cjaduPyggmGnOpXeun6/A/b02Y2Xunx1ZiGvKc=

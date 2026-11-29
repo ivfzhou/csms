@@ -13,8 +13,8 @@ module gitee.com/ivfzhou/csms/backend
 go 1.26
 
 require (
-	gitee.com/ivfzhou/csms/comm v1.0.1
-	gitee.com/ivfzhou/csms/fastlane_proxy v1.0.0
+	gitee.com/ivfzhou/csms/comm v1.0.2
+	gitee.com/ivfzhou/csms/fastlane_proxy v1.0.2
 	gitee.com/ivfzhou/modify-variables-temporarily/v3 v3.0.2
 	gitee.com/ivfzhou/tus-client/v2 v2.1.4
 	github.com/gin-gonic/gin v1.12.0
