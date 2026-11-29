@@ -13,7 +13,7 @@ module gitee.com/ivfzhou/csms/fastlane_proxy
 go 1.26
 
 require (
-	gitee.com/ivfzhou/csms/comm v1.0.1
+	gitee.com/ivfzhou/csms/comm v1.0.2
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-playground/validator/v10 v10.30.3
 	github.com/google/uuid v1.6.0
