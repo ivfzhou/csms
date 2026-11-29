@@ -13,8 +13,8 @@ module gitee.com/ivfzhou/csms/auto_signer
 go 1.26
 
 require (
-	gitee.com/ivfzhou/csms/backend v1.0.1
-	gitee.com/ivfzhou/csms/comm v1.0.1
+	gitee.com/ivfzhou/csms/backend v1.0.2
+	gitee.com/ivfzhou/csms/comm v1.0.2
 	gitee.com/ivfzhou/goroutine-util v1.0.8
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
