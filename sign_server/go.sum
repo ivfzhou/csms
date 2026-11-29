@@ -1,9 +1,9 @@
 filippo.io/edwards25519 v1.2.0 h1:crnVqOiS4jqYleHd9vaKZ+HKtHfllngJIiOpNpoJsjo=
 filippo.io/edwards25519 v1.2.0/go.mod h1:xzAOLCNug/yB62zG1bQ8uziwrIqIuxhctzJT18Q77mc=
-gitee.com/ivfzhou/csms/backend v1.0.1 h1:hPT7yxxRl/BLNLzfm0pbI8bjREuVSjH3xF9yMf0ssLQ=
-gitee.com/ivfzhou/csms/backend v1.0.1/go.mod h1:RE7bc8igoNSYlPsTTsTTK20I+shxWoJMk08Df9f6OWY=
-gitee.com/ivfzhou/csms/comm v1.0.1 h1:+bVbSbSfGmHeVpEk5I26qp+SVw6gk03noGhT9XCnEAA=
-gitee.com/ivfzhou/csms/comm v1.0.1/go.mod h1:tEVsxz6hzhLCI76t+5CMsXlg2LgBjJFzdc8n5Z++UWg=
+gitee.com/ivfzhou/csms/backend v1.0.2 h1:t++5KEUr8ZF1uGiGyNGMaAv0E4zR66w2SDBHJP1C1Xo=
+gitee.com/ivfzhou/csms/backend v1.0.2/go.mod h1:7gQNIw55nrT9oRZiCytKo7hEYPAg4Ake5iPuhw19ww0=
+gitee.com/ivfzhou/csms/comm v1.0.2 h1:pPi0tFwWx3bmF7RCzMwF6c0whw/T+UuhJNPmRnIOJ+4=
+gitee.com/ivfzhou/csms/comm v1.0.2/go.mod h1:1YnNHlxOQE1Mu5NYAuenLp1EERgu+Qa8ernPAqlJR3c=
 gitee.com/ivfzhou/goroutine-util v1.0.8 h1:Gw8piygNRhcZDQOoTCUzHmXIi+wTCNuntB3TBmZo48Q=
 gitee.com/ivfzhou/goroutine-util v1.0.8/go.mod h1:Qa6PYWSZ84helnlRX2gHDZnhEPOCuCNGFhQ/p+yiJmY=
 gitee.com/ivfzhou/tus-client/v2 v2.1.4 h1:Fdar9d0IhKEVHtGA3yXD0owNpF/edoEMTQr7Dv2/fe4=

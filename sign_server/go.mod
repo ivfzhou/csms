@@ -13,8 +13,8 @@ module gitee.com/ivfzhou/csms/sign_server
 go 1.26
 
 require (
-	gitee.com/ivfzhou/csms/backend v1.0.1
-	gitee.com/ivfzhou/csms/comm v1.0.1
+	gitee.com/ivfzhou/csms/backend v1.0.2
+	gitee.com/ivfzhou/csms/comm v1.0.2
 	github.com/rabbitmq/amqp091-go v1.13.0
 )
 
